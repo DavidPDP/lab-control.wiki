@@ -1,8 +1,8 @@
 # User Experience
-* Needs & Vision
-* Journey Mapping
-* Standards & Principles
+* [Needs & Vision](https://github.com/DavidPDP/lab-control/wiki/Needs-&-Vision)
+* [Journey Mapping](https://github.com/DavidPDP/lab-control/wiki/Journey-Mapping)
+* [Standards & Principles](https://github.com/DavidPDP/lab-control/wiki/Standards-&-Principles)
 
 # Resolution
-* Analysis & System
-* Design
+* [Analysis & System](https://github.com/DavidPDP/lab-control/wiki/Analysis-&-System)
+* [Design](https://github.com/DavidPDP/lab-control/wiki/Design)
